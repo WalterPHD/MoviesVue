@@ -1,4 +1,8 @@
-const apiKey = "813dadeb"; // Substitua pelo seu API Key
+// A chave da API vem do ficheiro .env.local (ver .env.example).
+const apiKey = import.meta.env.VITE_OMDB_API_KEY;
+if (!apiKey) {
+  console.warn("VITE_OMDB_API_KEY não está definida. Copie .env.example para .env.local e adicione a sua chave OMDb.");
+}
 const baseUrl = "https://www.omdbapi.com/";
 
 // Função para buscar detalhes do filme
