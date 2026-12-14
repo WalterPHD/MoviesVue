@@ -28,3 +28,8 @@ coverage
 *.sw?
 
 *.tsbuildinfo
+
+# Local environment files with API keys
+.env
+.env.*
+!.env.example
